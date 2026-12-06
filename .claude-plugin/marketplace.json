@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "ui-references",
+  "description": "The ui-references plugin: a private library of real UI screens, flows and designs (MCP server, GitHub sign-in) plus the skill that turns them into a Pattern brief.",
+  "owner": {
+    "name": "Sandro Tsurkava"
+  },
+  "plugins": [
+    {
+      "name": "ui-references",
+      "source": "./plugins/ui-references",
+      "description": "Search 66k real app screens and 5.6k curated designs, write a Pattern brief, then design or build in any medium.",
+      "category": "design",
+      "homepage": "https://ui-mcp.purispuli.org/install",
+      "tags": ["design", "ui", "mcp", "references", "prototyping"]
+    }
+  ]
+}
