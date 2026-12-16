@@ -3,7 +3,7 @@ name: ui-references
 description: Real-world UI references from the team's private ui-references library (66k screens from real web and mobile apps, 5.6k curated designs), turned into a Pattern brief before building. Use when the user asks for UI references, or asks to design, prototype or build a UI screen, page, flow or component, including terse requests such as "pricing page with three tiers, web" or "settings screen iOS"; and whenever the user or the project's CLAUDE.md or AGENTS.md says to use ui-references. Other skills may build from the brief. Not for bug fixes, refactors, tests, backend or other non-UI work.
 ---
 
-<!-- ui-references 0.7.0 (ui-references; https://ui-mcp.purispuli.org/install) -->
+<!-- ui-references 0.8.0 (ui-references; https://ui-mcp.purispuli.org/install) -->
 
 # ui-references
 
@@ -49,6 +49,12 @@ Search as much as is useful (no call limit), mixing tools:
   screens per app, so you see several products' takes.
 - `search_designs`: visual direction (mood, colour, type, polish). Tags are exact and
   case-sensitive, e.g. `tags=["Calm"]`.
+- Filters on what the image shows, for `search_screens` and `search_designs` (exact values):
+  `screen_type` (e.g. "settings", "onboarding", "empty_state", "paywall", "bottom_sheet",
+  "dashboard", "landing_page"; a wrong value returns the full list), `color_mode` ("light",
+  "dark", "mixed"), `density` ("airy", "balanced", "dense"). Use them when the brief fixes the
+  look, e.g. `search_screens("settings with toggles", color_mode="dark")`. Each result line
+  already shows its screen type, colour mode and density.
 - `get_reference(id)`: a larger image and metadata; for screens, `prev_id` / `next_id`.
 
 Query like a designer: what is on the screen, its state, a mood word ("calm", "dense"). Try
